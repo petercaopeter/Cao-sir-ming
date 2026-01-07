@@ -1,0 +1,5 @@
+{
+  "name": "StoryGrid AI（同一场景的局部场景可快速生成）",
+  "description": "A storyboard prompt generator that analyzes reference images to create cohesive 3x3 grid prompts with customizable camera angles and multi-language support.",
+  "requestFramePermissions": []
+}
